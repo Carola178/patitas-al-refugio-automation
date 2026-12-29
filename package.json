@@ -1,0 +1,23 @@
+{
+  "name": "patitas-al-refugio-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Carola178/patitas-al-refugio-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Carola178/patitas-al-refugio-automation/issues"
+  },
+  "homepage": "https://github.com/Carola178/patitas-al-refugio-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
