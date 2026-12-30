@@ -5,6 +5,8 @@ const validEmail = process.env.TEST_USER_EMAIL!;
 const validUsername = process.env.TEST_USER_USERNAME ?? 'jpablocasta';
 const validPassword = process.env.TEST_USER_PASSWORD!;
 
+test.use({ storageState: { cookies: [], origins: [] } });
+
 test.describe('Login - Camino feliz', () => {
   test('debería iniciar sesión y navegar a publicaciones', async ({ page }) => {
     const loginPage = new LoginPage(page);
